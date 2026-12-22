@@ -28,7 +28,7 @@ fn day_one(input: String) -> (u64, u64) {
 
 #[cfg(test)]
 mod tests {
-    // Import names from the outer scope so we don't need duplicate `use` statements.
+    // Import names from the outer scope.
     use super::*;
 
     #[test]
