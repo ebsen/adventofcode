@@ -5,9 +5,10 @@
 .nova
 .vscode
 
-# Ruby
-Gemfile.lock
-
 # Data files
 *.csv
 *.db
+
+# Added by cargo
+
+/target

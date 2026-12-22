@@ -1,6 +1,5 @@
 # Advent of Code
 
-## 2024
-This year, `language TBD`!
+## 2026
 
-A new branch containing _only_ 2024 code. Way simpler.
+This year, Rust. Maybe you've heard of it.
