@@ -1,5 +1,3 @@
 # Advent of Code
 
-## 2026
-
-This year, Rust. Maybe you've heard of it.
+Solutions to the [Advent of Code](https://adventofcode.com) puzzles, this year in Rust. Maybe you've heard of it.
